@@ -28,4 +28,4 @@ Para este projeto, as tecnologias que decidimos adotar são Ruby on Rails e Angu
 Arquitetura Lógica
 ----------------------
 
-![Logical Architecture Diagram](../docs/images/logical_architecture.png)
+![Logical Architecture Diagram](/images/logical_architecture.png)
