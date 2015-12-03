@@ -1,0 +1,3 @@
+# Revisão e Retrospetiva
+
+Neste sprint avançamos a nível do back-end e base de dados, sendo que alguns dos pontos previstos não ficaram concluídos devido a uma questão na forma como seriam alteradas algumas informações do site. Desta forma, a velocidade de trabalho realizado foi de 19 pontos, sendo que tínhamos previsto realizar entre 20 a 30, não tendo sido alcançada esta meta pelo motivo referido acima. Assim sendo, pretendemos avançar nesses pontos - visto termos esclarecido a nossa dúvida - e de seguida, aprimorar a componente visual e as páginas de back-office, bem como trabalhar na forma de pagamento (através da api de PayPal).
