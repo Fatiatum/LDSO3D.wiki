@@ -1,0 +1,3 @@
+# Revisão e Retrospetiva
+
+Neste último sprint avançamos com parte do que tínhamos planeado inicialmente, ficando a faltar a implementação do pagamento de produtos via PayPal, bem como melhorar todo o site a nível visual. Não nos foi foi possível avançar mais devido a trabalhos para outras UC's, restando terminar o que falta até à entrega final de Janeiro. Assim, nesta reta final, prevemos desenvolver a componente do pagamento, desenvolver testes ao sistema, melhorar visualmente o site e preparar a apresentação do produto.
